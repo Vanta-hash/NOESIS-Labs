@@ -1,0 +1,2 @@
+# Privacy
+Private by default. Minimise collection, disclosure and retention. Keep credentials outside continuity files. Respect personal, professional and third-party confidentiality. Do not transfer information between environments without appropriate permission. Review destination access and provider retention. Distinguish original evidence from interpretation; respect corrections. Do not claim deletion from backups, Git history or provider systems without verification. No central telemetry or compulsory reporting.
